@@ -1,0 +1,10 @@
+title       = "xsh"
+baseURL     = "https://explainshell-cli.tamnd.com/"
+description = "Explain shell commands using explainshell.com"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/explainshell-cli"
